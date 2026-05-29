@@ -478,7 +478,7 @@ details[open] summary::after {
 
 @media (max-width: 520px) {
   .hero h1 {
-    font-size: 23px;
+    font-size: 18px;
   }
 
   .btn,
