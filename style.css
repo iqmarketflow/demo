@@ -679,6 +679,13 @@ body {
 .hero p {
     font-size: 14px;
 }
+
+m-hero{
+        color: #e9f000;
+    font-weight: 900;
+    font-size: 23px;
+}
+  
 .btn {
     border: none;
     cursor: pointer;
